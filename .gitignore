@@ -1,0 +1,24 @@
+# n8n-skills is a separate repository (cloned from GitHub)
+n8n-skills/
+
+# Environment and secrets
+.env
+.env.*
+*.key
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Cursor project files
+.cursor/
